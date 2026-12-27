@@ -1,0 +1,569 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00FA5C2802CFACCF8933B525 /* NextClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7222ACFE8BC0B2C49934A01F /* NextClass.swift */; };
+		038584546E08ADF0BF79F5F6 /* Signals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE667BEEA1F6676B56F61A1 /* Signals.swift */; };
+		06B2C40F627B51A2BC9C82C4 /* Attendance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE50B99E14469AD37B15FCE /* Attendance.swift */; };
+		0806A3E488854F0E4B7DF5FD /* SchoolStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2D473C97AC393E8C768E4E2 /* SchoolStore.swift */; };
+		0F8AA29BA5AEE28A6943F92F /* BellPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27629DC9FF4685D0F3B57672 /* BellPlan.swift */; };
+		12865FB680FBC24A730B97F6 /* Tasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0DD9B924BAC5310880B378 /* Tasks.swift */; };
+		13C2F7210F551D7CC2AF8646 /* Demo.json in Resources */ = {isa = PBXBuildFile; fileRef = 280B196621F0935517EB9F3F /* Demo.json */; };
+		1856B3A7BB0F87774EF53CFA /* SchoolData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B799B4893F85A68EA61293FB /* SchoolData.swift */; };
+		208D235CCE3D632EFE639270 /* PhoneUpdates.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64878FAF3C63714309EEF58 /* PhoneUpdates.swift */; };
+		23CAE32F106F572A9ACDEDAC /* Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93EC398C3529048D8209638 /* Style.swift */; };
+		24D6079660F768F160F90249 /* BellSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D197C41045014011B106EB7 /* BellSettings.swift */; };
+		28C86FA7824CD8D5D2703AFD /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = B1F7261DD2867FF015EF5BB7 /* AppIcon.icon */; };
+		3B86164D3BFF2F4B6818BA6E /* Timetable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4271463C61ABD3C78E325F /* Timetable.swift */; };
+		5B8A7706E21D8C268D06D437 /* AgentPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1083DC48AEB5C4C753E1B3CD /* AgentPage.swift */; };
+		5C128665F1A8B011532BE40F /* Root.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5657DF917BAC5769B98DD465 /* Root.swift */; };
+		7813ECB0267C98C24221379B /* NextClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7222ACFE8BC0B2C49934A01F /* NextClass.swift */; };
+		7DAFB432AF85EDEA9FAE1A27 /* LiveLesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32234A418803D0515C233B39 /* LiveLesson.swift */; };
+		81056A171597272711F869BC /* NextClassWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E7E25E8782F50C476CAD6875 /* NextClassWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A88424EF773559EB89488EC5 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F85E1054D82C109ACD84B6B /* Account.swift */; };
+		BB76002FCBBA04FF86A741BC /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 192578D819938E93ED2D7C03 /* Models.swift */; };
+		D1C3C2B077FFA9C4F269A430 /* SchoolBell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D25BE3D7F342F7ADF956C6 /* SchoolBell.swift */; };
+		D22FEE50BF9A058AD114995D /* Today.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79A4F9AB27FD7C095B11EEA /* Today.swift */; };
+		D3917537034701908626BBF9 /* ClassActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA566E002031A5EA3CBEBEA /* ClassActivity.swift */; };
+		D98AB5BED3099D629F53F41D /* SkolaOnTimeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8912BECB724B53FF64895E7 /* SkolaOnTimeApp.swift */; };
+		EA412D6EB67A34DDD5D7A54C /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4637640581A55B5644C88E5 /* Demo.swift */; };
+		FCF0EC37B788631688583B46 /* SchoolService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD82F9F3F72AE33D5040FB4C /* SchoolService.swift */; };
+		FCFB63DF779382B9A4F24186 /* Grades.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62AC2B0EAD3F52E4B5AE3E1E /* Grades.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A24E4012664CE3857953DCBD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0778A1D10CBD993CDFF35C5B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF02058C6DD0E84412ED2071;
+			remoteInfo = NextClassWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		69C1338DBA7DC35DE2591680 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				81056A171597272711F869BC /* NextClassWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0D4271463C61ABD3C78E325F /* Timetable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timetable.swift; sourceTree = "<group>"; };
+		0F85E1054D82C109ACD84B6B /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		1083DC48AEB5C4C753E1B3CD /* AgentPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentPage.swift; sourceTree = "<group>"; };
+		192578D819938E93ED2D7C03 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		23842608D2F05514D7F17597 /* SkolaOnTime.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SkolaOnTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27629DC9FF4685D0F3B57672 /* BellPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BellPlan.swift; sourceTree = "<group>"; };
+		280B196621F0935517EB9F3F /* Demo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Demo.json; sourceTree = "<group>"; };
+		2FE667BEEA1F6676B56F61A1 /* Signals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Signals.swift; sourceTree = "<group>"; };
+		32234A418803D0515C233B39 /* LiveLesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveLesson.swift; sourceTree = "<group>"; };
+		5657DF917BAC5769B98DD465 /* Root.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Root.swift; sourceTree = "<group>"; };
+		5D0DD9B924BAC5310880B378 /* Tasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tasks.swift; sourceTree = "<group>"; };
+		62AC2B0EAD3F52E4B5AE3E1E /* Grades.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Grades.swift; sourceTree = "<group>"; };
+		6BE50B99E14469AD37B15FCE /* Attendance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attendance.swift; sourceTree = "<group>"; };
+		7222ACFE8BC0B2C49934A01F /* NextClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextClass.swift; sourceTree = "<group>"; };
+		9D197C41045014011B106EB7 /* BellSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BellSettings.swift; sourceTree = "<group>"; };
+		B1F7261DD2867FF015EF5BB7 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		B799B4893F85A68EA61293FB /* SchoolData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolData.swift; sourceTree = "<group>"; };
+		B8912BECB724B53FF64895E7 /* SkolaOnTimeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkolaOnTimeApp.swift; sourceTree = "<group>"; };
+		C4637640581A55B5644C88E5 /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+		C64878FAF3C63714309EEF58 /* PhoneUpdates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneUpdates.swift; sourceTree = "<group>"; };
+		C93EC398C3529048D8209638 /* Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Style.swift; sourceTree = "<group>"; };
+		E7E25E8782F50C476CAD6875 /* NextClassWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NextClassWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2D473C97AC393E8C768E4E2 /* SchoolStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolStore.swift; sourceTree = "<group>"; };
+		F3D25BE3D7F342F7ADF956C6 /* SchoolBell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolBell.swift; sourceTree = "<group>"; };
+		F79A4F9AB27FD7C095B11EEA /* Today.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Today.swift; sourceTree = "<group>"; };
+		FD82F9F3F72AE33D5040FB4C /* SchoolService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolService.swift; sourceTree = "<group>"; };
+		FFA566E002031A5EA3CBEBEA /* ClassActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassActivity.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		14CB1D36D37E811474771846 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				FFA566E002031A5EA3CBEBEA /* ClassActivity.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		21E0DD995CBA15BB90F9F4B5 = {
+			isa = PBXGroup;
+			children = (
+				7C3C838D48C223625A1605AD /* Live */,
+				2F9597A73B41942A44DF0A54 /* SchoolCore */,
+				D901C471CC1E43C5DC536CA6 /* SkolaOnTime */,
+				7EFC2F20DE248F3F0DAAF4F1 /* SkolaOnTime */,
+				14CB1D36D37E811474771846 /* Widget */,
+				2BF1E4B07FFC6E11262E080B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2BF1E4B07FFC6E11262E080B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E7E25E8782F50C476CAD6875 /* NextClassWidget.appex */,
+				23842608D2F05514D7F17597 /* SkolaOnTime.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F9597A73B41942A44DF0A54 /* SchoolCore */ = {
+			isa = PBXGroup;
+			children = (
+				27629DC9FF4685D0F3B57672 /* BellPlan.swift */,
+				C4637640581A55B5644C88E5 /* Demo.swift */,
+				192578D819938E93ED2D7C03 /* Models.swift */,
+				B799B4893F85A68EA61293FB /* SchoolData.swift */,
+				FD82F9F3F72AE33D5040FB4C /* SchoolService.swift */,
+				2FE667BEEA1F6676B56F61A1 /* Signals.swift */,
+			);
+			path = SchoolCore;
+			sourceTree = "<group>";
+		};
+		7C3C838D48C223625A1605AD /* Live */ = {
+			isa = PBXGroup;
+			children = (
+				7222ACFE8BC0B2C49934A01F /* NextClass.swift */,
+			);
+			path = Live;
+			sourceTree = "<group>";
+		};
+		7EFC2F20DE248F3F0DAAF4F1 /* SkolaOnTime */ = {
+			isa = PBXGroup;
+			children = (
+				F8EC94831728E9465CDC8483 /* Shared */,
+			);
+			name = SkolaOnTime;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		D901C471CC1E43C5DC536CA6 /* SkolaOnTime */ = {
+			isa = PBXGroup;
+			children = (
+				0F85E1054D82C109ACD84B6B /* Account.swift */,
+				1083DC48AEB5C4C753E1B3CD /* AgentPage.swift */,
+				B1F7261DD2867FF015EF5BB7 /* AppIcon.icon */,
+				6BE50B99E14469AD37B15FCE /* Attendance.swift */,
+				9D197C41045014011B106EB7 /* BellSettings.swift */,
+				62AC2B0EAD3F52E4B5AE3E1E /* Grades.swift */,
+				32234A418803D0515C233B39 /* LiveLesson.swift */,
+				C64878FAF3C63714309EEF58 /* PhoneUpdates.swift */,
+				5657DF917BAC5769B98DD465 /* Root.swift */,
+				F3D25BE3D7F342F7ADF956C6 /* SchoolBell.swift */,
+				F2D473C97AC393E8C768E4E2 /* SchoolStore.swift */,
+				B8912BECB724B53FF64895E7 /* SkolaOnTimeApp.swift */,
+				C93EC398C3529048D8209638 /* Style.swift */,
+				5D0DD9B924BAC5310880B378 /* Tasks.swift */,
+				0D4271463C61ABD3C78E325F /* Timetable.swift */,
+				F79A4F9AB27FD7C095B11EEA /* Today.swift */,
+			);
+			path = SkolaOnTime;
+			sourceTree = "<group>";
+		};
+		F8EC94831728E9465CDC8483 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				280B196621F0935517EB9F3F /* Demo.json */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ABA67461E29AF10D24358B61 /* SkolaOnTime */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD9E0C39CFBEBE87DB06939E /* Build configuration list for PBXNativeTarget "SkolaOnTime" */;
+			buildPhases = (
+				076C2A713325CCD41CC520B9 /* Sources */,
+				7F506774F43319F93BA234C0 /* Resources */,
+				69C1338DBA7DC35DE2591680 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				877243D9CA81E6240778F29B /* PBXTargetDependency */,
+			);
+			name = SkolaOnTime;
+			packageProductDependencies = (
+			);
+			productName = SkolaOnTime;
+			productReference = 23842608D2F05514D7F17597 /* SkolaOnTime.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BF02058C6DD0E84412ED2071 /* NextClassWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45635BE58CD938FBCE02BCB6 /* Build configuration list for PBXNativeTarget "NextClassWidget" */;
+			buildPhases = (
+				88A8583693F25B8678E66BD8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NextClassWidget;
+			packageProductDependencies = (
+			);
+			productName = NextClassWidget;
+			productReference = E7E25E8782F50C476CAD6875 /* NextClassWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0778A1D10CBD993CDFF35C5B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					ABA67461E29AF10D24358B61 = {
+						ProvisioningStyle = Automatic;
+					};
+					BF02058C6DD0E84412ED2071 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 31B9F2DE0367FF2FFEC7106E /* Build configuration list for PBXProject "SkolaOnTime" */;
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				cs,
+			);
+			mainGroup = 21E0DD995CBA15BB90F9F4B5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2BF1E4B07FFC6E11262E080B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABA67461E29AF10D24358B61 /* SkolaOnTime */,
+				BF02058C6DD0E84412ED2071 /* NextClassWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7F506774F43319F93BA234C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28C86FA7824CD8D5D2703AFD /* AppIcon.icon in Resources */,
+				13C2F7210F551D7CC2AF8646 /* Demo.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		076C2A713325CCD41CC520B9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A88424EF773559EB89488EC5 /* Account.swift in Sources */,
+				5B8A7706E21D8C268D06D437 /* AgentPage.swift in Sources */,
+				06B2C40F627B51A2BC9C82C4 /* Attendance.swift in Sources */,
+				0F8AA29BA5AEE28A6943F92F /* BellPlan.swift in Sources */,
+				24D6079660F768F160F90249 /* BellSettings.swift in Sources */,
+				EA412D6EB67A34DDD5D7A54C /* Demo.swift in Sources */,
+				FCFB63DF779382B9A4F24186 /* Grades.swift in Sources */,
+				7DAFB432AF85EDEA9FAE1A27 /* LiveLesson.swift in Sources */,
+				BB76002FCBBA04FF86A741BC /* Models.swift in Sources */,
+				7813ECB0267C98C24221379B /* NextClass.swift in Sources */,
+				208D235CCE3D632EFE639270 /* PhoneUpdates.swift in Sources */,
+				5C128665F1A8B011532BE40F /* Root.swift in Sources */,
+				D1C3C2B077FFA9C4F269A430 /* SchoolBell.swift in Sources */,
+				1856B3A7BB0F87774EF53CFA /* SchoolData.swift in Sources */,
+				FCF0EC37B788631688583B46 /* SchoolService.swift in Sources */,
+				0806A3E488854F0E4B7DF5FD /* SchoolStore.swift in Sources */,
+				038584546E08ADF0BF79F5F6 /* Signals.swift in Sources */,
+				D98AB5BED3099D629F53F41D /* SkolaOnTimeApp.swift in Sources */,
+				23CAE32F106F572A9ACDEDAC /* Style.swift in Sources */,
+				12865FB680FBC24A730B97F6 /* Tasks.swift in Sources */,
+				3B86164D3BFF2F4B6818BA6E /* Timetable.swift in Sources */,
+				D22FEE50BF9A058AD114995D /* Today.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88A8583693F25B8678E66BD8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3917537034701908626BBF9 /* ClassActivity.swift in Sources */,
+				00FA5C2802CFACCF8933B525 /* NextClass.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		877243D9CA81E6240778F29B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF02058C6DD0E84412ED2071 /* NextClassWidget */;
+			targetProxy = A24E4012664CE3857953DCBD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		119ED76967443ECDBFFFE50F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Škola OnTime";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cz.skolaontime.student;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2F8A1D95F4D4C73738978B7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Config/NextClass.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cz.skolaontime.student.nextclass;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5F46E397A80BD4EAA41BDC0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Škola OnTime";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cz.skolaontime.student;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		987712703156CC33391744F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Config/NextClass.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cz.skolaontime.student.nextclass;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D9FEC5DF25F5227348CA1E55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		DBCDB551007EB37E7D99C3BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		31B9F2DE0367FF2FFEC7106E /* Build configuration list for PBXProject "SkolaOnTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBCDB551007EB37E7D99C3BB /* Debug */,
+				D9FEC5DF25F5227348CA1E55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		45635BE58CD938FBCE02BCB6 /* Build configuration list for PBXNativeTarget "NextClassWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				987712703156CC33391744F4 /* Debug */,
+				2F8A1D95F4D4C73738978B7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BD9E0C39CFBEBE87DB06939E /* Build configuration list for PBXNativeTarget "SkolaOnTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				119ED76967443ECDBFFFE50F /* Debug */,
+				5F46E397A80BD4EAA41BDC0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0778A1D10CBD993CDFF35C5B /* Project object */;
+}

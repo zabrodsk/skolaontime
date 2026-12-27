@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+*.pdf binary
+*.png binary
+*.svg text
+*.pbxproj linguist-generated=true
+Shared/Demo.json linguist-generated=true

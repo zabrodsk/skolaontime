@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Škola OnTime · Kam po zvonění?</title>
+<meta name="theme-color" content="#f8f9f5">
+<meta name="description" content="Angličtina v A 308 za sedm minut. Rozvrh ze Školy Online na zamčeném iPhonu. Vyzkoušej si změnu učebny bez přihlášení.">
+<link rel="icon" href="../brand/logo/avatar.svg">
+<link rel="stylesheet" href="../brand/tokens.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header>
+  <a href="index.html" aria-label="Škola OnTime"><img class="logo" src="../brand/logo/lockup-ink.svg" alt="Škola OnTime"></a>
+  <nav><a href="#kod">Pro vývojáře</a><a href="#start" class="outline">Jak začít <span>↘</span></a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="copy">
+    <h1>Kam po<br><em>zvonění?</em></h1>
+    <p>Učebnu i čas do další hodiny uvidíš na zamčeném iPhonu. Rozvrh se načítá ze Školy Online.</p>
+    <button id="action">Změnit učebnu</button>
+    <small>Ukázka se smyšleným rozvrhem</small>
+  </div>
+  <div class="stage">
+    <div class="phone">
+      <div class="island"><b id="mini">B 204</b><i></i><time id="miniTime">7:42</time></div>
+      <span>Středa 14. října</span>
+      <div class="clock">10:42</div>
+      <svg aria-hidden="true" class="land" viewBox="0 0 310 420" preserveAspectRatio="none">
+        <path d="M0 164Q65 40 158 57T310 0V420H0Z" fill="#5d9387"/>
+        <path d="M0 82Q160 192 310 58V420H0Z" fill="#34695e"/>
+        <path d="M0 115Q123 241 310 130V420H0Z" fill="#19433d"/>
+        <path d="M0 242Q94 178 310 238V420H0Z" fill="#10312d"/>
+      </svg>
+      <div class="activity">
+        <div><small>Angličtina</small><strong id="room">B 204</strong></div>
+        <div><small>Začíná v 10:50</small><b id="count">7:42</b></div>
+      </div>
+      <div class="note" role="status">
+        <img src="../brand/logo/avatar.svg" alt="">
+        <div><b id="title">Stejná učebna</b><span id="event">Po fyzice zůstáváš v B 204.</span></div>
+      </div>
+      <div class="handle"></div>
+    </div>
+  </div>
+</section>
+<section class="guide" id="start">
+  <div><h2>Když měníš<br><em>učebnu.</em></h2><p>Jdeš vedle? Na konci hodiny ti může přijít číslo nové učebny. Když zůstáváš na místě, upozornění na přesun se neozve.</p></div>
+  <div class="steps">
+    <details open><summary>Jak aplikaci vyzkouším?</summary><p>Na Macu otevři v Xcode projekt <code>iOS/SkolaOnTime.xcodeproj</code>. Vyber simulátor iPhonu a stiskni ⌘R. První středa je smyšlená. Žádné heslo nepotřebuješ.</p></details>
+    <details><summary>Kde zapnu oznámení?</summary><p>Na vlastním iPhonu se přihlas ke Škole Online. Na kartě Dnes klepni na zvonek. Změny učeben, přesuny a živou aktivitu zapínáš zvlášť. Podrobnosti o hodině uvidíš i na zamčeném displeji.</p></details>
+    <details><summary>Co funguje bez internetu?</summary><p>Předem naplánované přesuny vycházejí z posledního rozvrhu. Změnu od školy uvidíš až po další úspěšné kontrole. Čas kontrol na pozadí řídí iOS. Od iOS 26 otevřením aplikace naplánuješ jednu nejbližší živou aktivitu.</p></details>
+  </div>
+</section>
+<section class="dev" id="kod">
+  <div><h2>Rozvrh pro<br><em>tvého agenta.</em></h2><p>Devět nástrojů MCP jen pro čtení. Tahle ukázka vypíše hodiny ze smyšlené středy. Potřebuješ Node.js 24 a zdrojové soubory projektu.</p></div>
+  <div class="terminal"><pre id="cmd">cd Agent
+npm ci
+npm run build
+node dist/skolaontime.mjs today --demo</pre><button id="copy">Kopírovat příkazy</button></div>
+</section>
+</main>
+<footer><span>Neoficiální klient pro Školu Online</span><a href="../README.md">Zdrojové soubory a návod ↗</a></footer>
+</body></html>

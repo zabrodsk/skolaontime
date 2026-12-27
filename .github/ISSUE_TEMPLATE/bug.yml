@@ -1,0 +1,24 @@
+name: Chyba v aplikaci
+description: Ukaž, co se stalo, na smyšleném příkladu.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Použij ukázkový účet. Neposílej skutečný rozvrh, zprávy, jména, známky, přihlašovací údaje ani výpisy ze školy.
+        Bezpečnostní problémy nahlas soukromě podle SECURITY.md.
+  - type: input
+    attributes:
+      label: Verze iOS, Xcode nebo Node.js
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Jak chybu zopakovat?
+      placeholder: Ve středu v ukázce otevřu rozvrh…
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Co jsi čekal a co se stalo?
+    validations:
+      required: true
