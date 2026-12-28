@@ -15,7 +15,7 @@ import { hasTyped, type Store } from './store.ts'
 
 let directory: Promise<School[]> | undefined
 const schools = () =>
-  (directory ??= fetch('./schools.json')
+  (directory ??= fetch('/schools.json')
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error())))
     .then(toSchools)
     .catch((e) => {

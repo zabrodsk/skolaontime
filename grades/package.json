@@ -9,10 +9,10 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "test": "node --test test/*.test.ts",
-    "check": "tsc && npm test && vite build",
+    "check": "npm test && npm run build",
     "schools": "node scripts/schools.mjs"
   },
   "dependencies": {
@@ -21,6 +21,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "preact-render-to-string": "^6.8.4",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   }

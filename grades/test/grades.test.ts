@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { average, markValue, need, needPoints, report, rounded, showAverage, usualWeights, view, type Mark, type Subject } from '../src/grades.ts'
+import { average, gradeFor, markValue, need, needPoints, pointsFor, report, rounded, showAverage, usualWeights, view, type Mark, type Subject } from '../src/grades.ts'
 
 const m = (value: number | null, weight = 1, extra: Partial<Mark> = {}): Mark => ({
   id: String(Math.random()), text: String(value), value, weight, day: '2026-10-01', title: '', ...extra,
@@ -57,6 +57,12 @@ test('points needed for a target', () => {
   assert.equal(needPoints([p(17, 20)], 80, 15), 11)
   assert.equal(needPoints([p(80, 100, 5), p(80, 100, 5)], 85, 100, 5), 95)
   assert.equal(needPoints([p(80, 100, 5), p(80, 100, 5)], 75, 100, 5), 65)
+})
+test('percent limits include their lower edge', () => {
+  const limits = [90, 75, 50, 25] as [number, number, number, number]
+  assert.deepEqual([100, 90, 89.99, 75, 50, 25, 24.9, 0].map((p) => gradeFor(p, limits)), [1, 1, 2, 2, 3, 4, 5, 5])
+  assert.deepEqual([pointsFor(90, 20), pointsFor(75, 21), pointsFor(50, 7)], [18, 16, 3.5])
+  for (let max = 1; max <= 60; max++) for (const l of limits) assert.ok((pointsFor(l, max) / max) * 100 >= l - 1e-6)
 })
 test('honours follow the 1,50 and nothing-below-two rules', () => {
   const f = (...list: number[]) => report(list.map((final, i) => ({ name: 'P' + i, final })))!

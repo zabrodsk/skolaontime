@@ -8,6 +8,7 @@
   --tint: #e8effd;
   --on-blue: #fff;
   --red: #c4281c;
+  --empty: #8a93a3;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -21,6 +22,7 @@
     --tint: #1c2a4b;
     --on-blue: #0d1530;
     --red: #ff8d80;
+    --empty: #6d7686;
     color-scheme: dark;
   }
 }
@@ -42,7 +44,9 @@ h2:focus, #account:focus { outline: none; }
 header { text-align: center; padding: 36px 20px 18px; }
 h1 { font-size: clamp(30px, 4.4vw, 42px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; }
 h1 a { text-decoration: none; }
-header p { color: var(--soft); margin-top: 8px; }
+header p { color: var(--soft); margin-top: 8px; text-wrap: balance; }
+header nav { font-size: 15px; margin-bottom: 8px; }
+header nav a { color: var(--blue); text-decoration: none; }
 .sources { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 0 20px; }
 .source { background: var(--tint); color: var(--blue); font-weight: 600; font-size: 16px; border-radius: 12px; padding: 11px 18px; }
 .link { color: var(--blue); font-weight: 550; font-size: 15px; padding: 10px 0; }
@@ -55,12 +59,11 @@ header p { color: var(--soft); margin-top: 8px; }
 .check input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); flex: none; }
 
 /* Calculator */
-#app { min-height: 540px; }
 .calc-box { container-type: inline-size; max-width: 900px; margin: 0 auto; padding: 32px 20px 72px; }
 .calc { display: grid; gap: 28px; }
 .answer { text-align: center; }
 .average { display: block; font-size: 108px; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
-.average.empty { color: var(--line); }
+.average.empty { color: var(--empty); }
 .sub { color: var(--soft); margin-top: 8px; }
 .name { width: 100%; border: 0; background: none; text-align: center; font-size: 21px; font-weight: 650; padding: 6px; border-radius: 10px; }
 .name::placeholder { color: var(--soft); opacity: 1; }
@@ -123,6 +126,20 @@ header p { color: var(--soft); margin-top: 8px; }
 .tabs span { color: var(--soft); margin-left: 4px; }
 .tabs button[aria-pressed='true'] { background: var(--field); }
 
+/* Percent and report tools */
+.row.two { grid-template-columns: 1fr 1fr; }
+.row.count { grid-template-columns: minmax(0, 1fr) 110px; }
+.row.count span { font-size: 18px; font-weight: 550; }
+.table > .check { margin-top: 12px; }
+.table .next-head { margin-top: 22px; }
+.limits { margin: 0; }
+.limits input { width: 62px; height: 42px; font-size: 17px; font-weight: 600; text-align: center; border: 2px solid transparent; border-radius: 12px; background: var(--field); color: var(--ink); }
+.limits input:focus { outline: none; border-color: var(--blue); }
+.limits th[scope='row'] { font-weight: 700; font-size: 19px; }
+.limits td { white-space: nowrap; }
+.limits .hit { color: var(--blue); }
+.verdict { font-size: 18px; }
+
 /* Imported grades */
 .workspace { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 52px; align-items: start; padding: 20px var(--gutter) 40px; }
 .detail .calc-box { padding: 0 0 48px; }
@@ -154,11 +171,28 @@ header p { color: var(--soft); margin-top: 8px; }
 .status { position: absolute; top: 20px; left: 40px; color: #14171f; font-size: 13px; font-weight: 650; }
 .status i { position: absolute; left: 70px; top: 0; width: 80px; height: 23px; border-radius: 20px; background: #0c0d10; }
 
-.questions { max-width: 640px; margin: 0 auto; padding: 56px 20px; }
-.questions h2 { font-size: 26px; letter-spacing: -0.02em; margin-bottom: 10px; }
+.text { max-width: 640px; margin: 0 auto; padding: 0 20px 56px; }
+.ad + .text { padding-top: 48px; }
+.text h2 { font-size: 25px; line-height: 1.2; letter-spacing: -0.02em; margin: 40px 0 12px; text-wrap: balance; }
+.text > h2:first-child { margin-top: 0; }
+.text p, .text ol, .text article ul { margin: 0 0 14px; }
+article ol, article ul { padding-left: 24px; margin: 0 0 14px; }
+article ol { list-style: decimal; }
+article ul { list-style: disc; }
+article li { padding: 3px 0; }
+.text a { color: var(--blue); }
+.formula { background: var(--field); border-radius: 12px; padding: 13px 16px; font-weight: 550; overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 16px; }
+th, td { text-align: left; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--line); font-weight: 450; }
+thead th { color: var(--soft); font-size: 15px; }
+tfoot th, tfoot td { font-weight: 650; }
 details { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; font-weight: 550; padding: 15px 0; }
-details p { padding-bottom: 18px; color: var(--soft); }
+.text details p { margin: 0; padding-bottom: 18px; color: var(--soft); }
+.more li { border-bottom: 1px solid var(--line); }
+.more a { display: block; padding: 13px 0; font-weight: 550; text-decoration: none; }
+.more a:hover { text-decoration: underline; }
+.center { text-align: center; }
 footer { text-align: center; padding: 10px 20px 40px; font-size: 15px; color: var(--soft); }
 
 /* Import dialog */

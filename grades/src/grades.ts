@@ -129,6 +129,15 @@ export function needPoints(counted: Mark[], goal: number, max: number, weight = 
   return Math.max(0, Math.ceil(got * 2 - eps) / 2)
 }
 
+/** Lowest percentage for marks 1 to 4. Anything below the last one is a 5. */
+export type Limits = [number, number, number, number]
+export const gradeFor = (percent: number, limits: Limits) => {
+  const at = limits.findIndex((limit) => percent >= limit - eps)
+  return at < 0 ? 5 : at + 1
+}
+/** Fewest points, in halves, that reach `percent`. */
+export const pointsFor = (percent: number, max: number) => Math.ceil((percent / 100) * max * 2 - eps) / 2
+
 export function report(finals: { name: string; final: number | null; skip?: boolean }[]) {
   const used = finals.filter((f): f is { name: string; final: number } => !f.skip && f.final != null)
   const missing = finals.filter((f) => !f.skip && f.final == null).map((f) => f.name)
@@ -158,6 +167,7 @@ export function usualWeights(marks: Mark[]) {
   return { usual, all: [...seen.keys()].sort((a, b) => a - b) }
 }
 
+export const plural = (n: number, one: string, few: string, many: string) => (n === 1 ? one : n > 1 && n < 5 ? few : many)
 export const decimal = (n: number, places = 2) => n.toFixed(places).replace('.', ',')
 export const short = (n: number) => String(Math.round(n * 100) / 100).replace('.', ',')
 

@@ -4,7 +4,7 @@
 
 Web zdarma pro výpočet váženého průměru. Známky napíšeš ručně, nebo je načteš z Bakalářů či Školy Online. Druhá část projektu [Škola OnTime](../README.md).
 
-Jméno, titulek, popis a odkazy jsou v [brand.json](brand.json). Snímek v reklamě je skutečná obrazovka aplikace Škola OnTime se smyšlenými daty.
+Jméno, adresa a odkazy jsou v [brand.json](brand.json), texty stránek v [scripts/pages.mjs](scripts/pages.mjs). Sestavení z nich vygeneruje hotové HTML pro každou stránku, mapu webu i stránku 404. Při změně textu uprav i datum `updated`. Snímek v reklamě je skutečná obrazovka aplikace Škola OnTime se smyšlenými daty.
 
 ## Spuštění
 

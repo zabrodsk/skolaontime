@@ -1,24 +1,21 @@
-import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
-
-const brand: Record<string, string> = JSON.parse(readFileSync(new URL('./brand.json', import.meta.url), 'utf8'))
+// @ts-expect-error plain JavaScript shared with the build script
+import { fill, pageAt } from './scripts/pages.mjs'
 
 export default defineConfig({
-  base: './',
+  base: '/',
   build: { target: 'es2022', assetsInlineLimit: 0, modulePreload: { polyfill: false } },
   plugins: [
     {
-      name: 'brand',
+      name: 'pages',
+      // Dev fills the template per request. A build keeps the slots for scripts/prerender.mjs.
       transformIndexHtml: {
         order: 'pre',
-        handler: (html, ctx) => {
-          const page = html.replace(/\{\{(\w+)\}\}/g, (_, key: string) => {
-            if (!brand[key]) throw new Error('Missing in brand.json: ' + key)
-            return brand[key]
-          })
-          // The dev server injects inline scripts and a websocket, so the policy applies to builds.
-          return ctx.server ? page.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '') : page
-        },
+        handler: (html, ctx) =>
+          ctx.server
+            ? // The dev server injects inline scripts and a websocket, so the policy applies to builds.
+              fill(html, pageAt(ctx.originalUrl ?? '/')).replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '')
+            : html,
       },
     },
   ],

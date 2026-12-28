@@ -1,12 +1,13 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks'
 import { Calculator, ReportSettings } from './Calculator.tsx'
-import { decimal, report, showAverage, view, type Subject } from './grades.ts'
+import { decimal, plural, report, showAverage, view, type Subject } from './grades.ts'
 import { Import } from './Import.tsx'
 import { emptySubject, useStore, type Store } from './store.ts'
 
 type System = 'bakalari' | 'skolaonline'
 
-export function App() {
+/** `only` limits the page to one school system, for the guides about Bakaláři and Škola Online. */
+export function App({ only }: { only?: System }) {
   const store = useStore()
   const [dialog, setDialog] = useState<System | null>(null)
   const landed = useRef(false)
@@ -23,7 +24,7 @@ export function App() {
   const manual = store.data.source === 'manual'
   return (
     <>
-      {manual ? <Manual store={store} open={setDialog} /> : <Workspace store={store} open={setDialog} />}
+      {manual ? <Manual store={store} open={setDialog} only={only} /> : <Workspace store={store} open={setDialog} />}
       {dialog && <Import store={store} system={dialog} close={close} />}
     </>
   )
@@ -31,7 +32,7 @@ export function App() {
 
 const written = (s: Subject) => s.marks.filter((m) => m.text.trim()).length
 
-function Manual({ store, open }: { store: Store; open: (s: System) => void }) {
+function Manual({ store, open, only }: { store: Store; open: (s: System) => void; only?: System }) {
   const { subjects } = store.data
   const [active, setActive] = useState(0)
   const [focusName, setFocusName] = useState(false)
@@ -56,12 +57,16 @@ function Manual({ store, open }: { store: Store; open: (s: System) => void }) {
   return (
     <>
       <div class="sources">
-        <button type="button" class="source" onClick={() => open('bakalari')}>
-          Načíst z Bakalářů
-        </button>
-        <button type="button" class="source" onClick={() => open('skolaonline')}>
-          Načíst ze Školy Online
-        </button>
+        {only !== 'skolaonline' && (
+          <button type="button" class="source" onClick={() => open('bakalari')}>
+            Načíst z Bakalářů
+          </button>
+        )}
+        {only !== 'bakalari' && (
+          <button type="button" class="source" onClick={() => open('skolaonline')}>
+            Načíst ze Školy Online
+          </button>
+        )}
       </div>
       {several && (
         <div class="tabs" role="group" aria-label="Předměty">
@@ -129,7 +134,6 @@ const ago = (time: number) => {
   if (minutes < 60) return `před ${minutes} min`
   return new Date(time).toLocaleString('cs-CZ', { day: 'numeric', month: 'numeric', hour: 'numeric', minute: '2-digit' })
 }
-const plural = (n: number, one: string, few: string, many: string) => (n === 1 ? one : n > 1 && n < 5 ? few : many)
 
 function Report({ store }: { store: Store }) {
   const result = report(

@@ -27,7 +27,7 @@ const spoken = (v: number) => (v % 1 ? Math.floor(v) + ' minus' : String(v))
 const blankMark = (id: string): Mark => ({ id, text: '', value: null, weight: 1, day: today(), title: '' })
 
 /** A number input that keeps what is being typed and reports only readable values. */
-function Num(props: {
+export function Num(props: {
   label: string
   value: number | null
   set: (n: number | null) => void
