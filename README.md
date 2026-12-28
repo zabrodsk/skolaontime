@@ -42,7 +42,7 @@ node scripts/listen.mjs --demo
 
 ## Kalkulačka známek
 
-**[kalkulacka-znamek.pages.dev](https://kalkulacka-znamek.pages.dev/)** je samostatný web zdarma ([zdrojový kód](grades/README.md)). Načte známky z Bakalářů nebo Školy Online a spočítá, co s průměrem udělá další písemka.
+**[kalkulackaznamek.pages.dev](https://kalkulackaznamek.pages.dev/)** je samostatný web zdarma ([zdrojový kód](grades/README.md)). Načte známky z Bakalářů nebo Školy Online a spočítá, co s průměrem udělá další písemka.
 
 ## Stav projektu
 

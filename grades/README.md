@@ -1,6 +1,6 @@
 # Kalkulačka známek
 
-**[kalkulacka-znamek.pages.dev](https://kalkulacka-znamek.pages.dev/)**
+**[kalkulackaznamek.pages.dev](https://kalkulackaznamek.pages.dev/)**
 
 Web zdarma pro výpočet váženého průměru. Známky napíšeš ručně, nebo je načteš z Bakalářů či Školy Online. Druhá část projektu [Škola OnTime](../README.md).
 
@@ -14,7 +14,7 @@ npm ci
 npm run dev
 ```
 
-`npm run check` spustí kontrolu typů, testy a sestavení. Výsledek ve složce `dist` jsou statické soubory pro libovolný hosting s HTTPS. Žádný server ani databázi nepotřebuje. Web běží na Cloudflare Pages, novou verzi nahraješ příkazem `npx wrangler pages deploy dist --project-name kalkulacka-znamek --branch main`.
+`npm run check` spustí kontrolu typů, testy a sestavení. Výsledek ve složce `dist` jsou statické soubory pro libovolný hosting s HTTPS. Žádný server ani databázi nepotřebuje. Web běží na Cloudflare Pages, novou verzi nahraješ příkazem `npx wrangler pages deploy dist --project-name kalkulackaznamek --branch main`.
 
 ## Co umí
 
