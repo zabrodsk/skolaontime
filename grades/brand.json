@@ -1,0 +1,8 @@
+{
+  "name": "Kalkulačka známek",
+  "title": "Kalkulačka známek: vážený průměr pro Bakaláře a Školu Online",
+  "description": "Spočítej si vážený průměr známek. Napiš je ručně, nebo si je načti z Bakalářů či Školy Online. Zdarma a bez registrace.",
+  "url": "https://kalkulacka-znamek.pages.dev/",
+  "source": "https://github.com/zabrodsk/skolaontime",
+  "ontime": "https://github.com/zabrodsk/skolaontime"
+}

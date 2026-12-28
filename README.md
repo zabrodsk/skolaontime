@@ -40,6 +40,10 @@ node scripts/listen.mjs --demo
 
 [Zapojení do MCP klienta a události `school.changed`](docs/mcp.md) · [Přispět do projektu](CONTRIBUTING.md) · [Nahlásit problém soukromě](SECURITY.md)
 
+## Kalkulačka známek
+
+**[kalkulacka-znamek.pages.dev](https://kalkulacka-znamek.pages.dev/)** je samostatný web zdarma ([zdrojový kód](grades/README.md)). Načte známky z Bakalářů nebo Školy Online a spočítá, co s průměrem udělá další písemka.
+
 ## Stav projektu
 
 Zdrojová verze pro vlastní sestavení. Testy používají smyšlená data. Funkčnost skutečného přihlášení závisí na škole a dostupnosti API. Projekt neobsahuje podepsanou aplikaci, účet ani přednastaveného příjemce.

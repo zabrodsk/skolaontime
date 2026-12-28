@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https: 'self'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{url}}nahled.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{url}}">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<script type="module" src="/src/main.tsx"></script>
+</head>
+<body>
+<a class="skip" href="#app">Přeskočit na kalkulačku</a>
+<header><h1><a href="./">{{name}}</a></h1><p>Zdarma a bez registrace</p></header>
+<main>
+  <div id="app"><noscript><p class="hint">Kalkulačka potřebuje zapnutý JavaScript.</p></noscript></div>
+
+  <aside class="ad" aria-label="Reklama na aplikaci Škola OnTime">
+    <div>
+      <small>Reklama</small>
+      <h2>Chceš rychlejší a lepší appku na Školu Online?</h2>
+      <p>Škola OnTime ti ukáže rozvrh, učebny, úkoly, známky i absenci. Další hodinu vidíš rovnou na zamčeném iPhonu.</p>
+      <a class="button" href="{{ontime}}" target="_blank" rel="noopener">Zobrazit Škola OnTime</a>
+      <p class="fine">Neoficiální appka, zdarma. Zatím není v App Storu, nainstaluješ ji z Macu.</p>
+    </div>
+    <div class="phone">
+      <img src="./skola-ontime.webp" width="780" height="1688" loading="lazy" alt="Aplikace Škola OnTime: právě běží fyzika v učebně B 204, pod ní zbytek dnešních hodin a úkoly.">
+      <span class="status" aria-hidden="true">10:17<i></i></span>
+    </div>
+  </aside>
+
+  <section class="questions">
+    <h2>Časté otázky</h2>
+    <details><summary>Kam jde moje heslo?</summary><p>Z prohlížeče rovnou na server Bakalářů nebo Školy Online. Náš server mezi tím není, protože žádný nemáme. Heslo nikam neukládáme.</p></details>
+    <details><summary>Jak se počítá vážený průměr?</summary><p>Každá známka se vynásobí svojí vahou, všechno se sečte a vydělí součtem vah. Mínus přidává půl stupně, takže 2- je 2,5. U bodů se získané body vydělí součtem maximálních bodů. Když mají písemky různou váhu, obojí se nejdřív vynásobí vahou.</p></details>
+    <details><summary>Proč škola ukazuje jiný průměr?</summary><p>Některé školy počítají mínusy, body nebo zvláštní známky po svém. Když nám po načtení vyjde něco jiného, uvidíš obě čísla.</p></details>
+    <details><summary>Přihlašuju se přes Microsoft. Půjde to?</summary><p>Ne, potřebuješ jméno a heslo přímo do Bakalářů. Jestli je nemáš, požádej o ně školu, nebo známky napiš ručně.</p></details>
+    <details><summary>Patří to Bakalářům nebo Škole Online?</summary><p>Ne. Je to nezávislý projekt zdarma. Ani jedna firma ho nevydává ani neschvaluje. O známkách na vysvědčení rozhoduje učitel.</p></details>
+  </section>
+</main>
+<footer><a href="{{source}}">Zdrojový kód</a></footer>
+</body>
+</html>
